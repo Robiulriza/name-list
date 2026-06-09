@@ -1,0 +1,38 @@
+body {
+    display: flex;
+    justify-content: center;
+    margin: auto;
+}
+
+
+h2 {
+    text-align: center;
+}
+
+.input {
+    display: flex;
+}
+
+.add-btn {
+     padding: 10px 15px;
+     background-color: #007BFF;
+     color: white;
+     cursor: pointer;
+}
+
+
+.li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+.delete-btn {
+    background-color: #dc3545;
+    color: white;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
